@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Espaço Florescer - Surpresa</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: #f7a8c8; /* cor da logo */
+      font-family: Arial, sans-serif;
+      color: #fff;
+      overflow: hidden;
+    }
+
+    /* Logo */
+    .logo {
+      width: 220px;
+      margin-bottom: 20px;
+    }
+
+    /* Caixa de Presente */
+    #gift {
+      width: 200px;
+      cursor: pointer;
+      animation: blink 1.5s infinite;
+    }
+
+    @keyframes blink {
+      0%, 100% { transform: scale(1); filter: drop-shadow(0 0 15px #ff69b4); }
+      50% { transform: scale(1.05); filter: drop-shadow(0 0 25px #ff1493); }
+    }
+
+    /* Texto inicial */
+    #click-text {
+      margin-top: 10px;
+      font-size: 1.3rem;
+      text-shadow: 0 0 10px #000;
+      animation: pulseText 2s infinite;
+    }
+
+    @keyframes pulseText {
+      0% {opacity: 1;}
+      50% {opacity: 0.5;}
+      100% {opacity: 1;}
+    }
+
+    /* Conteúdo revelado */
+    .hidden {
+      display: none;
+      text-align: center;
+      width: 100%;
+    }
+
+    .promo {
+      font-size: 2rem;
+      font-weight: bold;
+      margin-bottom: 20px;
+      text-shadow: 0 0 15px #ff1493;
+    }
+
+    /* Carrossel lateral */
+    .carousel-container {
+      width: 90%;
+      max-width: 350px;
+      overflow: hidden;
+      border-radius: 15px;
+      margin: 0 auto;
+      box-shadow: 0 0 20px rgba(0,0,0,0.4);
+    }
+
+    .carousel {
+      display: flex;
+      animation: slide 12s infinite linear;
+    }
+
+    .carousel img {
+      width: 350px;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    @keyframes slide {
+      0% {transform: translateX(0);}
+      33% {transform: translateX(-100%);}
+      66% {transform: translateX(-200%);}
+      100% {transform: translateX(0);}
+    }
+
+    /* Serviços */
+    .services {
+      margin-top: 20px;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: #ff69b4;
+      padding: 12px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+      width: 130px;
+      font-size: 0.9rem;
+    }
+
+    .card h4 {
+      margin: 0;
+      font-size: 1rem;
+    }
+
+    .card p {
+      margin: 5px 0 0;
+      font-weight: bold;
+    }
+
+    /* Botão WhatsApp */
+    .btn-whatsapp {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 20px;
+      background: #25d366;
+      color: white;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.1rem;
+      box-shadow: 0 0 20px #128c7e;
+      transition: transform 0.2s;
+    }
+
+    .btn-whatsapp:hover {
+      transform: scale(1.1);
+    }
+
+    /* Explosão da caixa */
+    .explode {
+      animation: explodeAnim 1s forwards;
+    }
+
+    @keyframes explodeAnim {
+      0% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.5) rotate(45deg); opacity: 0.7; }
+      100% { transform: scale(0); opacity:
+<!-- partial -->
+  
+</body>
+</html>
